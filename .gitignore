@@ -1,0 +1,27 @@
+# --- environments / build ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# --- DATA & OUTPUTS: contain PII (names, card numbers, photos) — NEVER COMMIT ---
+data/
+gallery/
+out/
+out_*/
+inspect/
+**/viewer/
+**/viewer_*/
+**/thumbs/
+*.parquet
+*.csv
+*.log
+annotations.json
+
+# --- os / editor ---
+.DS_Store
+.idea/
+.vscode/

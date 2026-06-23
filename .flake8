@@ -1,0 +1,9 @@
+[flake8]
+max-line-length = 100
+extend-ignore = E203,W503
+exclude = .venv,__pycache__,data,out,out_50k,out_full,inspect
+# viewer.py / cluster_review.py embed long HTML+JS template literals that
+# cannot be wrapped; black keeps real code within the limit.
+per-file-ignores =
+    jaali/viewer.py:E501
+    jaali/cluster_review.py:E501

@@ -1,0 +1,7 @@
+google-cloud-storage>=2.18
+imagehash>=4.3
+Pillow>=10
+pybktree>=1.1
+pandas>=2.0
+pyarrow>=15
+duckdb>=1.0
